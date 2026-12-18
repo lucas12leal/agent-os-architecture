@@ -1,0 +1,11 @@
+[
+  {"question": "status of Northwind Bakery", "expected": "northwind-bakery"},
+  {"question": "did Dana pay the setup invoice?", "expected": "northwind-bakery"},
+  {"question": "what is our current price for small shops", "expected": "pricing-2026-12"},
+  {"question": "how much is the setup fee", "expected": "pricing-2026-12"},
+  {"question": "who decides spend at the bakery", "expected": "dana-reyes"},
+  {"question": "what do I do every Monday", "expected": "weekly-review"},
+  {"question": "the assistant that takes orders on the shop's number", "expected": "order-assistant"},
+  {"question": "Dana Reyes", "expected": "dana-reyes"},
+  {"question": "what was the setup fee on 2026-11-03", "expected": "pricing-2026-11", "prefer_current": false}
+]
